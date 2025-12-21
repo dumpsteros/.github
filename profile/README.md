@@ -1,4 +1,4 @@
-# Dumpster OS 🗑️
+# Dumpster OS
 
 <div align="center">
 
@@ -28,7 +28,7 @@ Modern distros ship with so much unnecessary cruft that we've normalized install
 ## The Stack
 
 - **Linux Kernel**: The actual Linux part of "Linux"
-- **Busybox**: 300+ Unix utilities in a single -1MB binary (insane compression ratio)
+- **Busybox**: 300+ Unix utilities in a single -1MB binary
 - **Custom Init**: Lightning-fast boot sequence that doesn't waste your time
 - **No GNU**: We said what we said
 - **Manual Everything**: Every component compiled and configured by hand
@@ -68,17 +68,14 @@ Dumpster OS is built on the principle that less is more, fewer dependencies mean
 
 ## Contributing
 
-Found a bug? Want to add a feature? Think we're missing something? PRs welcome. Just keep it minimal, if your contribution adds 50MB to the final image, we're probably gonna ask questions.
-
-## Community
-
-This is a community-driven project for people who actually care about computing fundamentals. No gatekeeping, no elitism, just people who think modern software has gone off the rails and want to do something about it.
+Found a bug? Want to add a feature? Think we're missing something?<br>
+You can submit requests for things to add at [the issues page!](https://github.com/dumpsteros/dumpsteros/issues)
 
 ---
 
 <div align="center">
 
-**One person's trash is another person's operating system** 🗑️✨
+**One person's trash is another person's treasure** 🗑️✨
 
 [Documentation](https://github.com/dumpsteros#COMING-SOON) • [Download](https://github.com/dumpsteros/dumpsteros/releases) • [Build Guide](https://github.com/dumpsteros/dumpsteros#Using)
 
