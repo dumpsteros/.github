@@ -15,7 +15,7 @@
 
 ## What's This About?
 
-Dumpster OS is what happens when you realize modern computing is bloated af. We're talking a full Linux distro that weighs less than 75MB—yes, you read that right. No GNU bloat, no unnecessary packages, just pure Linux kernel + Busybox doing the heavy lifting.
+Dumpster OS is what happens when you realize modern computing is bloated af. We're talking a full Linux distro that weighs less than 75MB, yes, you read that right. No GNU bloat, no unnecessary packages, just pure Linux kernel + Busybox doing the heavy lifting.
 
 This isn't some toy project. It's a fully functional OS built from scratch that'll run on hardware so old your parents might've used it in college.
 
@@ -28,7 +28,7 @@ Modern distros ship with so much unnecessary cruft that we've normalized install
 ## The Stack
 
 - **Linux Kernel**: The actual Linux part of "Linux"
-- **Busybox**: 300+ Unix utilities in a single ~1MB binary (insane compression ratio)
+- **Busybox**: 300+ Unix utilities in a single -1MB binary (insane compression ratio)
 - **Custom Init**: Lightning-fast boot sequence that doesn't waste your time
 - **No GNU**: We said what we said
 - **Manual Everything**: Every component compiled and configured by hand
@@ -64,15 +64,15 @@ Check out our repos to:
 
 Computing shouldn't require throwing money at hardware upgrades every few years. Good software should run on old hardware. Period.
 
-Dumpster OS is built on the principle that less is more—fewer dependencies mean fewer bugs, faster boots, and systems that just work. We're not trying to be Ubuntu or Arch or whatever. We're trying to be *different*, and that's the point.
+Dumpster OS is built on the principle that less is more, fewer dependencies mean fewer bugs, faster boots, and systems that just work. We're not trying to be Ubuntu or Arch or whatever. We're trying to be *different*, and that's the point.
 
 ## Contributing
 
-Found a bug? Want to add a feature? Think we're missing something? PRs welcome. Just keep it minimal—if your contribution adds 50MB to the final image, we're probably gonna ask questions.
+Found a bug? Want to add a feature? Think we're missing something? PRs welcome. Just keep it minimal, if your contribution adds 50MB to the final image, we're probably gonna ask questions.
 
 ## Community
 
-This is a community-driven project for people who actually care about computing fundamentals. No gatekeeping, no elitism—just people who think modern software has gone off the rails and want to do something about it.
+This is a community-driven project for people who actually care about computing fundamentals. No gatekeeping, no elitism, just people who think modern software has gone off the rails and want to do something about it.
 
 ---
 
@@ -80,6 +80,6 @@ This is a community-driven project for people who actually care about computing 
 
 **One person's trash is another person's operating system** 🗑️✨
 
-[Documentation](https://github.com/dumpster-os/docs) • [Download](https://github.com/dumpster-os/releases) • [Build Guide](https://github.com/dumpster-os/build)
+[Documentation](https://github.com/dumpsteros#COMING-SOON) • [Download](https://github.com/dumpsteros/dumpsteros/releases) • [Build Guide](https://github.com/dumpsteros/dumpsteros#Using)
 
 </div>
